@@ -1,0 +1,117 @@
+# Check the upload login. It READS ONLY: it uploads nothing, changes nothing on the server,
+# and prints no address, no login name, no password and no folder name. Only yes and no.
+# Run it by hand: Actions, "Check the upload login", Run workflow.
+# The login lives only in this project's locked settings (Settings, Secrets and variables, Actions):
+#   FTP_SERVER, FTP_USERNAME, FTP_PASSWORD, FTP_FOLDER.
+
+name: Check the upload login
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Look, do not touch
+        env:
+          FTP_SERVER: ${{ secrets.FTP_SERVER }}
+          FTP_USERNAME: ${{ secrets.FTP_USERNAME }}
+          FTP_PASSWORD: ${{ secrets.FTP_PASSWORD }}
+          FTP_FOLDER: ${{ secrets.FTP_FOLDER }}
+        run: |
+          set -u
+          say() { echo "$1"; echo "- $1" >> "$GITHUB_STEP_SUMMARY"; }
+
+          # 1. Are the four settings entered, and are they clean (no space or line break pasted in)?
+          stop=0
+          for n in FTP_SERVER FTP_USERNAME FTP_PASSWORD FTP_FOLDER; do
+            v="${!n:-}"
+            if [ -z "$v" ]; then say "SETTING $n: EMPTY"; [ "$n" = FTP_FOLDER ] || stop=1; continue; fi
+            if [ "$n" != FTP_PASSWORD ] && [ "$v" != "$(printf '%s' "$v" | tr -d '[:space:]')" ]; then
+              say "SETTING $n: entered, BUT it has a space or a line break in it"
+            else
+              say "SETTING $n: entered"
+            fi
+          done
+          if [ "$stop" = 1 ]; then say "VERDICT: cannot test, a setting is empty."; exit 1; fi
+
+          case "$FTP_SERVER" in
+            *://*|*/*) say "SERVER SHAPE: it has ftp:// or a slash in it. It should be the bare address." ;;
+            *) say "SERVER SHAPE: a bare address, good." ;;
+          esac
+
+          folder="${FTP_FOLDER:-public_html/}"
+          folder="${folder#./}"
+          case "$folder" in
+            ""|*/) say "FOLDER SHAPE: ends in a slash, good." ;;
+            *) say "FOLDER SHAPE: it does NOT end in a slash. The uploader needs one on the end." ;;
+          esac
+
+          # Every look below throws away what the server sends back and keeps only the result number.
+          look() { curl -sS --ssl-reqd --insecure --ftp-pasv --connect-timeout 20 --max-time 60 -u "${FTP_USERNAME}:${FTP_PASSWORD}" -o /dev/null "$@" 2>/dev/null; echo $?; }
+          base="ftp://${FTP_SERVER}/"
+
+          # 2. Does the login work?
+          rc=$(look --head "$base")
+          case $rc in
+            0)  say "LOGIN: works." ;;
+            67) say "LOGIN: REFUSED. Check the login name and the password."; say "VERDICT: the login is refused."; exit 1 ;;
+            6)  say "LOGIN: the server address cannot be found. Check FTP_SERVER."; say "VERDICT: the address is wrong."; exit 1 ;;
+            7|28|35) say "LOGIN: could not connect (result $rc). FTP_SERVER should be the FTP address the host shows for the package, not the site's own name."; say "VERDICT: cannot connect."; exit 1 ;;
+            *)  say "LOGIN: failed (result $rc)."; say "VERDICT: the login failed."; exit 1 ;;
+          esac
+
+          # 3. Can files travel? (A list of the first folder, thrown away. This is the connection an upload uses.)
+          rc=$(look --list-only "$base")
+          if [ "$rc" = 0 ]; then say "FILE CONNECTION: works."; files=1
+          else say "FILE CONNECTION: FAILED (result $rc). This happens when FTP_SERVER is the site's own name. Use the FTP address the host shows."; files=0; fi
+
+          # 4. Where is WordPress?
+          wp_top=$(look --head "${base}wp-login.php")
+          wp_pub=$(look --head "${base}public_html/wp-login.php")
+          wproot=""
+          if [ "$wp_top" = 0 ]; then say "WORDPRESS: found in the folder the login opens in."; wproot=""; haswp=1
+          elif [ "$wp_pub" = 0 ]; then say "WORDPRESS: found in public_html."; wproot="public_html/"; haswp=1
+          else say "WORDPRESS: not found in the login's first folder or in public_html."; haswp=0; fi
+          if [ "$haswp" = 1 ]; then
+            rc=$(look --head "${base}${wproot}wp-content/mu-plugins/rentherapy-loader.php")
+            if [ "$rc" = 0 ]; then say "THE NIGHT SKY: its loader file is there, so this is the RenTherapy package."
+            else say "THE NIGHT SKY: its loader file was not found beside that WordPress (result $rc)."; fi
+          fi
+
+          # 5. The upload folder itself.
+          danger=0
+          rc=$(look --head "${base}${folder}")
+          if [ "$rc" = 0 ]; then
+            say "UPLOAD FOLDER: exists."
+            for f in wp-login.php wp-config.php index.php .htaccess index.html; do
+              r=$(look --head "${base}${folder}${f}")
+              if [ "$r" = 0 ]; then
+                say "IN THE UPLOAD FOLDER: $f is there."
+                case "$f" in wp-login.php|wp-config.php) danger=1 ;; esac
+              else
+                say "IN THE UPLOAD FOLDER: no $f."
+              fi
+            done
+          else
+            say "UPLOAD FOLDER: not there yet (result $rc). The uploader makes it on the first upload."
+            parent="${folder%/}"
+            case "$parent" in */*) parent="${parent%/*}/" ;; *) parent="" ;; esac
+            r=$(look --head "${base}${parent}")
+            if [ "$r" = 0 ]; then say "THE FOLDER ABOVE IT: exists."; else say "THE FOLDER ABOVE IT: NOT there either (result $r). Check FTP_FOLDER."; fi
+            r=$(look --head "${base}${parent}wp-login.php")
+            if [ "$r" = 0 ]; then say "THE FOLDER ABOVE IT: is the WordPress folder, so the machine would sit inside the site, in a folder of its own."; fi
+          fi
+
+          # 6. The verdict.
+          if [ "$danger" = 1 ]; then
+            say "VERDICT: STOP. The upload folder is the one WordPress lives in. A first upload would replace its front page and its rules file. Change FTP_FOLDER so it ends in a folder of its own, for example machine/."
+          elif [ "$files" = 0 ]; then
+            say "VERDICT: the login works but files cannot travel. Fix FTP_SERVER."
+          else
+            say "VERDICT: the login works, files can travel, and the upload folder is not WordPress's own."
+          fi
