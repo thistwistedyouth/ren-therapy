@@ -1,6 +1,6 @@
 # The plan: RenTherapy, the machine
 
-Purpose: what this machine is, how it differs from Qrious Fruity, and the order it is built in | Read when: every leg | Written: 8 Dec 2026 | A DRAFT: nothing is built until Clive says go. His questions are in section 14.
+Purpose: what this machine is, how it differs from Qrious Fruity, and the order it is built in | Read when: every leg | Written: 8 Dec 2026 | Clive said go the same day: "Defaults fine. Have cleared site." The questions and their answers are in section 14.
 
 ## 1. What it is
 A second cabinet. Qrious Fruity (qriousfruity.com) is a retro neon fruit machine that pays out in message-led songs, never money. This is that machine again, in a folder of its own at rentherapy.co.uk/machine/, where every song is a Ren song.
@@ -23,10 +23,9 @@ The same as Qrious Fruity, word for word in its effect:
 - A small real link to a gambling support service (GamCare) in the foot, because the machine borrows the look of gambling.
 
 ## 3. Where it lives, and what it never touches
-- THE NIGHT SKY STAYS. rentherapy.co.uk is a WordPress site: a night sky of Ren's songs. It stays the front page, exactly as it is.
-- THE MACHINE HAS ITS OWN FOLDER, so its address is rentherapy.co.uk/machine/. Every address inside the machine is relative (it finds its own files from wherever it sits), so it works from a folder.
-- THE UPLOAD goes only into that folder. Qrious Fruity's front page and server rules file, uploaded into the top folder, would replace WordPress's own. A read-only check (`.github/workflows/check-login.yml`) says whether the upload folder is WordPress's; it is run after any change to the upload settings, before any save.
-- This project changes NOTHING in WordPress: no file, no setting, no link to the machine. A link from the night sky is Clive's to add, or a line in `IDEAS.md`.
+- THE NIGHT SKY IS GONE FROM THE SERVER. rentherapy.co.uk was a WordPress site: a night sky of Ren's songs. Clive cleared it on 8 Dec 2026 ("Have cleared site"). The read-only check then found no WordPress in the folder the login opens in, and the front of the site answers "Forbidden", which is what an empty folder says.
+- THE MACHINE HAS ITS OWN FOLDER, so its address is rentherapy.co.uk/machine/. Every address inside the machine is relative (it finds its own files from wherever it sits), so it works from a folder, and from the front of the site if Clive moves it there. That move is one locked setting (question 3).
+- THE UPLOAD goes only into the folder in the locked setting. This project's front page and server rules file, uploaded into a folder that holds WordPress, would replace WordPress's own. So the upload file asks the server first and refuses, and a read-only check (`.github/workflows/check-login.yml`) is run after any change to the upload settings, before any save.
 - The night sky's own code is not in this repo and is not copied into it. This repo is public; that code is not.
 
 ## 4. Ren's name
@@ -59,10 +58,10 @@ RenTherapy's own rule, kept: it is not a replacement for therapy. It is a first 
 | The pearls from LineSwiper | On the curtains, the card, the glass | Left out of version one |
 | The Department's nuggets | About 100 | The same list, read through for any line that does not fit |
 | The share words and pictures | "Won at qriousfruity.com" | "Won at rentherapy.co.uk/machine" and five new preview pictures |
-| What the device remembers | Names beginning `qf.` | Names beginning `rtm.`, so nothing meets what the night sky keeps |
+| What the device remembers | Names beginning `qf.` | Names beginning `rtm.`, its own |
 | The server's database, the desk, the codes | Its own | Its own, new and empty, inside the machine's folder |
 | The uploader's own list | `.qrious-fruity-uploaded.json` | `.ren-therapy-uploaded.json` |
-| The privacy note | One site | Says it covers the machine only; the night sky is a separate part of the site |
+| The privacy note | One site | The same promises, with this machine's name and address |
 | The weight, the look, the reels, credits, reactions, hot moments, the Daily Draw, the deck, sending a spin, the set of five, the weekly chart, winter, the night shift | | Unchanged |
 
 ## 8. The cards and the songs
@@ -95,28 +94,28 @@ As in Qrious Fruity: a YouTube link, a card, "Why does this one work for you? (T
 - No AI is called by the machine.
 
 ## 12. Not in version one
-The pearls, artist pages, accounts, a link from the night sky, the machine as the front page, one shared engine for every machine, any change to WordPress. Each is a line in `IDEAS.md`.
+The pearls, artist pages, accounts, the night sky brought back, one shared engine for every machine. Each is a line in `IDEAS.md`.
 
 ## 13. The legs
 Six legs, one stop after leg 5. Each writes its own brief in `docs/steps/` first.
 
 | Leg | What | Done when |
 |---|---|---|
-| 1 | The bones: the quick round (`tools/check.sh`), the upload file with its own list name, a holding page, the server check | rentherapy.co.uk/machine/ shows the holding page, the night sky is as it was, and the server check says whether PHP and SQLite are there |
+| 1 | The bones: the quick round (`tools/check.sh`), the upload file with its own list name, a holding page, the server check | rentherapy.co.uk/machine/ shows the holding page, and the server check says whether PHP and SQLite are there |
 | 2 | The copy: Qrious Fruity's machine with the names, words, addresses and storage names changed; sending in and the server switched off | The machine spins and plays at /machine/ at both sizes; nothing on the page says qriousfruity.com; every copied file is in `docs/SOURCES.md` |
 | 3 | The library: every song a Ren song, sorted into the five cards, the Dark marks, the top prize pool, the picks list | `tools/library/PICKS.md` lists every song with a reason; only songs that need no listening play until Clive's yes |
 | 4 | The server (SAFE): its own database, the gate whole with its tests, the desk, sending in | The safety test messages, typed by hand into the live machine, are all held; an ordinary one waits for Clive |
 | 5 | The walk and the words: the door, the unofficial line, the privacy note, the share words and pictures, both sizes, keyboard, Less motion. THEN THE ONE STOP | Clive has the stop checklist |
 | 6 | After Clive's reply: his changes, the songs he said yes to switched on, the last walk | The report and the closing diary entry |
 
-A leg stops the run only for: anything that could let credits be bought; new words reaching other people without the safety gate; anything that would touch WordPress or the top folder of the site; a check that fails twice.
+A leg stops the run only for: anything that could let credits be bought; new words reaching other people without the safety gate; an upload folder that holds another site; a check that fails twice.
 
 ## 14. Questions for Clive
-Each has a default, chosen so it is easy to undo. "The defaults are fine" is an answer.
+Each has a default, chosen so it is easy to undo. CLIVE'S ANSWER TO ALL NINE (8 Dec 2026): "Defaults fine." QUESTION 3 IS OPEN AGAIN, because he cleared the site in the same breath: with nothing at the front, should the machine be the front page?
 
 1. REN'S NAME AND A GAMBLING LOOK. Build on as an unofficial machine (the default, with the rules in section 4), or ask Ren's team before anyone is told about it?
 2. THE NAME ON THE MARQUEE. Default: QRIOUS FRUITY, with the plate THE RENTHERAPY CABINET. UNOFFICIAL. Or your own words.
-3. THE ADDRESS. Default: rentherapy.co.uk/machine/ beside the night sky. The other way round (the machine in front) is a line in `IDEAS.md`.
+3. THE ADDRESS. Default: rentherapy.co.uk/machine/. The night sky it was to sit beside is cleared, so the front of the site is empty: the machine can be the front page instead, if Clive types the folder setting again.
 4. STRONG LANGUAGE. Default: allowed, and the 18+ door says so.
 5. THE HEAVY SONGS (Hi Ren, Genesis, Jenny's Tale, the Money Game songs, the Inpatient songs and the six marked sensitive). Default: listed, in The Moon with the note, and off until you have listened and said yes to each.
 6. THE TOP PRIZE. Default: a live session. Or name your own.
