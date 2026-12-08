@@ -103,16 +103,16 @@ jobs:
           server-dir: ${{ secrets.FTP_FOLDER }}
           state-name: .ren-therapy-uploaded.json
 
-      # A read from GitHub's own computer, in the machine's folder and at the front of the site.
+      # A read from GitHub's own computer, at the front of the site, where the machine is.
       # It never fails the run: some hosts turn GitHub away. Open the address yourself: that is the look that counts.
       - name: Read the live page
         if: env.HAS_LOGIN == 'true'
         run: |
           for try in 1 2 3; do
-            for where in "https://rentherapy.co.uk/machine/" "https://rentherapy.co.uk/"; do
+            for where in "https://rentherapy.co.uk/"; do
               page="$(curl -sS -L --max-time 20 "${where}?$(date +%s)" || true)"
               if echo "$page" | grep -q "content=\"${GITHUB_SHA}\""; then echo "::notice title=Live::${where} has this save."; exit 0; fi
             done
             sleep 10
           done
-          echo "::notice title=Not seen yet::The upload ran, but GitHub could not read this save at rentherapy.co.uk/machine/ or at the front of the site. Open the address yourself."
+          echo "::notice title=Not seen yet::The upload ran, but GitHub could not read this save at the front of rentherapy.co.uk. Open the address yourself."

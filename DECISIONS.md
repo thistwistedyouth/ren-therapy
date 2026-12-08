@@ -9,9 +9,10 @@ One line per decision Clive makes: the date and his words in quotes (typos corre
 - 2026-12-08: The plan. Asked whether to set this project up and write its plan: "Yes, write the plan."
 - 2026-12-08: The go, and the site. Asked whether the plan's nine defaults were fine to build from: "Defaults fine. Have cleared site." (He cleared the WordPress night sky from the server himself. The read-only check then found no WordPress there.)
 - 2026-12-08: The front page. Asked whether, now the site is cleared, the machine should be the front page of rentherapy.co.uk: "Yes, the front page." (He types the folder setting again as `./`; the check is run before anything uploads there.)
+- 2026-12-08: The move. Asked whether the folder setting had saved: "Saved, move it." (The read-only check found the front folder empty, with no WordPress in it. The machine was then uploaded there and seen live at https://rentherapy.co.uk/ at both sizes.)
 
 ## Made for him in the planning chat (each easy to undo; each is a question in `docs/PLAN.md`, section 14, and he said "Defaults fine" to all nine)
-- The machine sits in its own folder, /machine/. (Written when the night sky was still the front page. It is cleared now, so whether the machine becomes the front page is asked again.)
+- The machine sits in its own folder, /machine/. (Written when the night sky was still the front page. UNDONE on 8 Dec 2026 by Clive's "Yes, the front page": the machine is the front page now.)
 - The marquee keeps the cabinet's own name, QRIOUS FRUITY, with a plate under it: THE RENTHERAPY CABINET. UNOFFICIAL. Ren's name is used only as fact.
 - It is copied from Qrious Fruity as it stands when leg 1 runs, not after its leg 9. What changes there later is brought across by a brief.
 - The same five tarot cards. The songs come from Clive's own list (51 Ren videos and 7 by The Big Push, his band), 40 to 50 of them.
@@ -28,7 +29,7 @@ One line per decision Clive makes: the date and his words in quotes (typos corre
 - The holding page is one small file: no font files, no scripts.
 - The upload file asks the server whether WordPress is in the upload folder before every upload, and refuses if it is.
 - All four upload settings must be entered: there is no folder the upload falls back to.
-- The live read looks in the machine's folder and at the front of the site, and says which has the save.
+- The live read looks in the machine's folder and at the front of the site, and says which has the save. (Since the move it looks at the front only.)
 
 ## Made for him in leg 2 (each easy to undo; the why is in `docs/steps/02-the-copy.md`)
 - Eight songs play until leg 3: Ren's and The Big Push's from Qrious Fruity's own list, clean and not Dark.

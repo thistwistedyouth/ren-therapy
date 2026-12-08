@@ -3,12 +3,12 @@
 LEGS 1 AND 2 ARE DONE (8 Dec 2026). Next is leg 3, the real song list (`docs/PLAN.md`, section 13).
 
 ## Now (8 Dec 2026)
-- THE MACHINE IS LIVE at https://rentherapy.co.uk/machine/. It asks once if you are 18 or over, a pull of the lever wins a song, the song plays in the cabinet's screen in YouTube's privacy player, and a tarot card pops out after it. Walked live in a real browser at 390 by 664 and at 1280 by 800: nothing scrolls, no errors, and the page carries the stamp of its own save.
+- THE MACHINE IS THE FRONT PAGE: it is live at https://rentherapy.co.uk/ (moved there on 8 Dec 2026, after the read-only check found the front folder empty with no WordPress in it). It asks once if you are 18 or over, a pull of the lever wins a song, the song plays in the cabinet's screen in YouTube's privacy player, and a tarot card pops out after it. Walked live in a real browser at 390 by 664 and at 1280 by 800: nothing scrolls, no errors, and the page carries the stamp of its own save.
 - IT IS QRIOUS FRUITY'S MACHINE, COPIED at its save `be1ca5c`, with this cabinet's names and words: the plate THE RENTHERAPY CABINET. UNOFFICIAL. above the sign, the unofficial line and "not therapy" on the door and in the 18+ panel, the top prize "a live session", the address rentherapy.co.uk on every share word and picture.
 - EIGHT SONGS PLAY, a stand-in until leg 3: by Ren or The Big Push, clean and not Dark (Sun 4, Star 2, Strength 2). A Moon or Lovers win plays one of the eight.
 - SENDING IN AND THE SERVER ARE OFF. The server scripts are on the server but shut: every one answers "Forbidden" except the server check. Seen live: `api/submit.php`, `api/feed.php`, `api/lookup.php`, `admin/` and `data/` all refuse; `api/health.php` answers. The machine itself asks the server nothing.
 - THE PEARLS ARE OFF and the page does not speak of them.
-- THE FRONT OF THE SITE IS STILL EMPTY ("Forbidden"). Clive said "Yes, the front page" on 8 Dec; the folder setting had not been typed again when leg 2 was saved, so the upload still goes to `machine/`.
+- AN OLD COPY IS STILL AT /machine/. It is leg 2's upload from before the move. No save reaches it any more, so it will fall behind. It is Clive's to delete at the host (see Waiting for Clive). After the move the front was walked again at both sizes: a spin cost a credit, the song opened in the privacy player, the shut scripts still refuse, nothing failed to load.
 
 ## Next
 Leg 3: the real list. Every song a Ren or Big Push song from Clive's own list, sorted into the five cards, each with a reason and a starter card in the Department's voice, the Dark marks, the live session pool, and `tools/library/PICKS.md` for Clive's yes or no. Only songs that need no listening play until he answers.
@@ -29,7 +29,7 @@ Leg 3: the real list. Every song a Ren or Big Push song from Clive's own list, s
 - QRIOUS FRUITY'S OWN HANDOVER NOTES (its `STATUS.md`) list the events, the switches and what each file does. The storage names there begin `qf.`; here they begin `rtm.`.
 
 ## Waiting for Clive
-- THE FRONT PAGE: type `FTP_FOLDER` again as `./` (a full stop and a slash) and press Update secret. Then ask for the check. After the next save the machine is at https://rentherapy.co.uk/. The old copy at /machine/ stays on the server until you delete the `machine` folder in 20i's file manager; do that once the front shows the machine.
+- THE OLD COPY: the front shows the machine now, so delete the `machine` folder in 20i's file manager. Nothing in the machine uses it. Until then https://rentherapy.co.uk/machine/ shows an older copy.
 - THE HEAVY SONGS: after leg 3, the picks list will ask for a yes or no on each song. A song with no answer does not play.
 - THE DESK'S LOCK: after leg 4, put your own lock on the `admin` folder at 20i. Never tell a session what it is.
 

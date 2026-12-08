@@ -3,7 +3,7 @@
 Purpose: what this machine is, how it differs from Qrious Fruity, and the order it is built in | Read when: every leg | Written: 8 Dec 2026 | Clive said go the same day: "Defaults fine. Have cleared site." The questions and their answers are in section 14.
 
 ## 1. What it is
-A second cabinet. Qrious Fruity (qriousfruity.com) is a retro neon fruit machine that pays out in message-led songs, never money. This is that machine again, in a folder of its own at rentherapy.co.uk/machine/, where every song is a Ren song.
+A second cabinet. Qrious Fruity (qriousfruity.com) is a retro neon fruit machine that pays out in message-led songs, never money. This is that machine again, as the front page of rentherapy.co.uk, where every song is a Ren song.
 
 Pull the lever, the reels land on a tarot card, the song plays in the cabinet's own screen, then the card pops out with a message from the person who sent that song in.
 
@@ -24,7 +24,7 @@ The same as Qrious Fruity, word for word in its effect:
 
 ## 3. Where it lives, and what it never touches
 - THE NIGHT SKY IS GONE FROM THE SERVER. rentherapy.co.uk was a WordPress site: a night sky of Ren's songs. Clive cleared it on 8 Dec 2026 ("Have cleared site"). The read-only check then found no WordPress in the folder the login opens in, and the front of the site answers "Forbidden", which is what an empty folder says.
-- THE MACHINE HAS ITS OWN FOLDER, so its address is rentherapy.co.uk/machine/. Every address inside the machine is relative (it finds its own files from wherever it sits), so it works from a folder, and from the front of the site if Clive moves it there. That move is one locked setting (question 3).
+- THE MACHINE IS THE FRONT PAGE: its address is rentherapy.co.uk. It began in a folder of its own, /machine/, while the night sky was still the front; Clive cleared the night sky and moved it on 8 Dec 2026 (question 3). Every address inside the machine is relative (it finds its own files from wherever it sits), so the move was one locked setting and no file changed.
 - THE UPLOAD goes only into the folder in the locked setting. This project's front page and server rules file, uploaded into a folder that holds WordPress, would replace WordPress's own. So the upload file asks the server first and refuses, and a read-only check (`.github/workflows/check-login.yml`) is run after any change to the upload settings, before any save.
 - The night sky's own code is not in this repo and is not copied into it. This repo is public; that code is not.
 
@@ -50,7 +50,7 @@ RenTherapy's own rule, kept: it is not a replacement for therapy. It is a first 
 ## 7. What changes from Qrious Fruity
 | Part | In Qrious Fruity | Here |
 |---|---|---|
-| The address | qriousfruity.com | rentherapy.co.uk/machine/ |
+| The address | qriousfruity.com | rentherapy.co.uk |
 | The songs | 39, many artists | 40 to 50, every one a Ren song (section 8) |
 | The top prize | "JACKPOT: a Ren song" | "JACKPOT: a live session" (section 9) |
 | The 18+ door | Adults; pays in songs | The same, plus: strong language, heavy subjects, unofficial, not therapy |
@@ -89,7 +89,7 @@ As in Qrious Fruity: a YouTube link, a card, "Why does this one work for you? (T
 
 ## 11. Safety, and what is kept
 - The gate, the three cards (safety, quiet, gentle), the desk and the daily limits are Qrious Fruity's, unchanged.
-- The desk is at `/machine/admin/`, refused to everyone until Clive puts his own lock on that folder at the host.
+- The desk is at `/admin/`, refused to everyone until Clive puts his own lock on that folder at the host.
 - Kept on the server, and only this: each submission (the link, the card, the message, the nickname), counts against a song, and anonymous codes for credits. No email addresses, no accounts, no raw IP addresses, no analytics, no cookies.
 - No AI is called by the machine.
 
@@ -115,7 +115,7 @@ Each has a default, chosen so it is easy to undo. CLIVE'S ANSWER TO ALL NINE (8 
 
 1. REN'S NAME AND A GAMBLING LOOK. Build on as an unofficial machine (the default, with the rules in section 4), or ask Ren's team before anyone is told about it?
 2. THE NAME ON THE MARQUEE. Default: QRIOUS FRUITY, with the plate THE RENTHERAPY CABINET. UNOFFICIAL. Or your own words.
-3. THE ADDRESS. Default: rentherapy.co.uk/machine/. The night sky it was to sit beside is cleared, so the front of the site is empty: the machine can be the front page instead, if Clive types the folder setting again.
+3. THE ADDRESS. Default: rentherapy.co.uk/machine/. ANSWERED 8 Dec 2026: "Yes, the front page." The night sky it was to sit beside is cleared, Clive typed the folder setting again, and the machine is at rentherapy.co.uk.
 4. STRONG LANGUAGE. Default: allowed, and the 18+ door says so.
 5. THE HEAVY SONGS (Hi Ren, Genesis, Jenny's Tale, the Money Game songs, the Inpatient songs and the six marked sensitive). Default: listed, in The Moon with the note, and off until you have listened and said yes to each.
 6. THE TOP PRIZE. Default: a live session. Or name your own.

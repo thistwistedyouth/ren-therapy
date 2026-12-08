@@ -4,7 +4,7 @@ WHO DOES THIS HELP?
 # RenTherapy, the machine: the rules every session reads first
 
 ## What this is
-A second cabinet, copied from Qrious Fruity (qriousfruity.com, repo `qrious-fruity`), in a folder of its own at rentherapy.co.uk/machine/ (the folder is Clive's setting; the front of the site is his to give it). Every song in it is a Ren song. It pays out in songs, never money. It is UNOFFICIAL: not made with, or endorsed by, Ren or his team, and the page always says so. The plan is `docs/PLAN.md`.
+A second cabinet, copied from Qrious Fruity (qriousfruity.com, repo `qrious-fruity`), the front page of rentherapy.co.uk (the upload folder is Clive's locked setting; he moved the machine to the front on 8 Dec 2026). Every song in it is a Ren song. It pays out in songs, never money. It is UNOFFICIAL: not made with, or endorsed by, Ren or his team, and the page always says so. The plan is `docs/PLAN.md`.
 
 RenTherapy's night sky (the WordPress site that was at rentherapy.co.uk) was cleared from the server by Clive on 8 Dec 2026. Its code is NOT in this repo and is never copied into it.
 
@@ -39,7 +39,7 @@ I SAID GO on 8 Dec 2026 ("Defaults fine"). GO FAST: a save to `main` goes straig
 - Nothing is built that is not in `docs/PLAN.md` or a brief in `docs/steps/`. A new idea costs one line in `IDEAS.md` first.
 
 ## How a change reaches the live site
-A save to `main` is live within a few minutes: GitHub runs `bash tools/check.sh`, asks the server whether WordPress is in the upload folder (and stops if it is), then uploads the folder `public/` into the machine's own folder (`.github/workflows/publish.yml`). Run the quick round yourself first. After the save, open https://rentherapy.co.uk/machine/ in a real browser and look. A green tick on GitHub is not proof, and a red cross is not proof either.
+A save to `main` is live within a few minutes: GitHub runs `bash tools/check.sh`, asks the server whether WordPress is in the upload folder (and stops if it is), then uploads the folder `public/` into the folder Clive's setting names, the front of the site (`.github/workflows/publish.yml`). Run the quick round yourself first. After the save, open https://rentherapy.co.uk/ in a real browser and look. A green tick on GitHub is not proof, and a red cross is not proof either.
 
 The uploader only removes files it uploaded itself, and it keeps its list under a name of its own, so what the server makes (the database) and everything WordPress owns is never touched by an upload. Never put a database file in the repo.
 
