@@ -12,7 +12,7 @@ When leg 2 copies the machine, Qrious Fruity's own `docs/SOURCES.md` comes with 
 |---|---|---|---|
 | `docs/BRIEF.md` | qrious-fruity, `docs/BRIEF.md` | `be1ca5c` | Nothing |
 | `docs/REPORT.md` | qrious-fruity, `docs/REPORT.md` | `be1ca5c` | Nothing |
-| `CLAUDE.md` | qrious-fruity, `CLAUDE.md` (the shape and most of the rules) | `be1ca5c` | Rewritten for this machine: the night sky is never touched, Ren's name only as fact, not therapy, every heavy song carries its note |
+| `CLAUDE.md` | qrious-fruity, `CLAUDE.md` (the shape and most of the rules) | `be1ca5c` | Rewritten for this machine: the upload never lands on another site, Ren's name only as fact, not therapy, every heavy song carries its note |
 | `docs/PLAN.md` | qrious-fruity, `docs/PLAN.md` (the shape; the machine it describes) | `be1ca5c` | Written new: only what differs from Qrious Fruity |
 | `.github/workflows/check-login.yml` | qrious-fruity, `.github/scripts/ftp-seed-state.sh` (the way it asks the server a question without a file connection) | `be1ca5c` | Written new around that idea; reads only, prints only yes and no |
 | `tools/check.sh` | qrious-fruity, `tools/check.sh` as it was at its own leg 1 | `c4ccb86` | "Leg 5" became "leg 4" twice; a new part 2b added: the unofficial line, no "official" or "powered by", "not therapy", nothing that says qriousfruity.com, the upload's own list name and its refusal step, nothing of WordPress in the repo |

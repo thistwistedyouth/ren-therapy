@@ -101,7 +101,7 @@ Six legs, one stop after leg 5. Each writes its own brief in `docs/steps/` first
 
 | Leg | What | Done when |
 |---|---|---|
-| 1 | The bones: the quick round (`tools/check.sh`), the upload file with its own list name, a holding page, the server check | rentherapy.co.uk/machine/ shows the holding page, and the server check says whether PHP and SQLite are there |
+| 1, DONE 8 Dec 2026 (brief 01, save `aeb2c63`, seen live at both sizes) | The bones: the quick round (`tools/check.sh`), the upload file with its own list name, a holding page, the server check | rentherapy.co.uk/machine/ shows the holding page, and the server check says whether PHP and SQLite are there |
 | 2 | The copy: Qrious Fruity's machine with the names, words, addresses and storage names changed; sending in and the server switched off | The machine spins and plays at /machine/ at both sizes; nothing on the page says qriousfruity.com; every copied file is in `docs/SOURCES.md` |
 | 3 | The library: every song a Ren song, sorted into the five cards, the Dark marks, the top prize pool, the picks list | `tools/library/PICKS.md` lists every song with a reason; only songs that need no listening play until Clive's yes |
 | 4 | The server (SAFE): its own database, the gate whole with its tests, the desk, sending in | The safety test messages, typed by hand into the live machine, are all held; an ordinary one waits for Clive |
