@@ -1,0 +1,4 @@
+# CLIVE'S DESK: nobody may open this folder until Clive puts his own lock on it at the host
+# (20i: password-protect the folder /admin/). Then, and only then, this line comes off.
+# The desk's scripts live in this folder, so the lock covers them all.
+Require all denied

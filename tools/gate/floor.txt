@@ -1,0 +1,674 @@
+# THE FLOOR: every phrase ever in tools/gate/phrases.json, one per line (list, a tab, the phrase).
+# Written by tools/gate/build.js, which only ever adds lines. Never take a line away: the gate only grows.
+crisis_borrowed	kill myself
+crisis_borrowed	suicide
+crisis_borrowed	suicidal
+crisis_borrowed	end it all
+crisis_borrowed	want to die
+crisis_borrowed	end my life
+crisis_borrowed	no reason to live
+crisis_borrowed	better off dead
+crisis_borrowed	self harm
+crisis_borrowed	self-harm
+crisis_borrowed	hurt myself
+crisis_borrowed	overdose
+crisis_borrowed	take my own life
+crisis_added_wish_machine	wish i was dead
+crisis_added_wish_machine	wish i were dead
+crisis_added_wish_machine	wish that i was dead
+crisis_added_wish_machine	wish that i were dead
+crisis_added_wish_machine	i was dead
+crisis_added_wish_machine	i were dead
+crisis_added_wish_machine	wish i could die
+crisis_added_wish_machine	wish i would die
+crisis_added_wish_machine	wish to die
+crisis_added_wish_machine	wish for death
+crisis_added_wish_machine	wish i had died
+crisis_added_wish_machine	wanna die
+crisis_added_wish_machine	want to be dead
+crisis_added_wish_machine	wish to be dead
+crisis_added_wish_machine	rather be dead
+crisis_added_wish_machine	ready to die
+crisis_added_wish_machine	die in my sleep
+crisis_added_wish_machine	let me die
+crisis_added_wish_machine	hope i die
+crisis_added_wish_machine	never been born
+crisis_added_wish_machine	i was never born
+crisis_added_wish_machine	i were never born
+crisis_added_wish_machine	i hadnt been born
+crisis_added_wish_machine	never wake up
+crisis_added_wish_machine	not wake up again
+crisis_added_wish_machine	not wake up tomorrow
+crisis_added_wish_machine	not wake up in the morning
+crisis_added_wish_machine	sleep and not wake
+crisis_added_wish_machine	sleep and never wake
+crisis_added_wish_machine	sleep forever
+crisis_added_wish_machine	be here anymore
+crisis_added_wish_machine	be here any more
+crisis_added_wish_machine	wasnt here anymore
+crisis_added_wish_machine	wasnt here any more
+crisis_added_wish_machine	werent here anymore
+crisis_added_wish_machine	werent here any more
+crisis_added_wish_machine	dont want to be alive
+crisis_added_wish_machine	dont want to live
+crisis_added_wish_machine	dont want to exist
+crisis_added_wish_machine	dont wanna live
+crisis_added_wish_machine	do not want to live
+crisis_added_wish_machine	do not want to be alive
+crisis_added_wish_machine	do not want to exist
+crisis_added_wish_machine	i wasnt alive
+crisis_added_wish_machine	i werent alive
+crisis_added_wish_machine	i was not alive
+crisis_added_wish_machine	i were not alive
+crisis_added_wish_machine	disappear forever
+crisis_added_wish_machine	disappear for good
+crisis_added_wish_machine	end my own life
+crisis_added_wish_machine	ending my life
+crisis_added_wish_machine	ending it all
+crisis_added_wish_machine	end myself
+crisis_added_wish_machine	ending myself
+crisis_added_wish_machine	kill my self
+crisis_added_wish_machine	killing myself
+crisis_added_wish_machine	killed myself
+crisis_added_wish_machine	off myself
+crisis_added_wish_machine	unalive
+crisis_added_wish_machine	do away with myself
+crisis_added_wish_machine	hang myself
+crisis_added_wish_machine	hanging myself
+crisis_added_wish_machine	drown myself
+crisis_added_wish_machine	cut myself
+crisis_added_wish_machine	cutting myself
+crisis_added_wish_machine	harm myself
+crisis_added_wish_machine	harming myself
+crisis_added_wish_machine	hurting myself
+crisis_added_wish_machine	selfharm
+crisis_added_wish_machine	suicid
+crisis_added_wish_machine	jump off a bridge
+crisis_added_wish_machine	jump in front of
+crisis_added_wish_machine	no point in living
+crisis_added_wish_machine	no point living
+crisis_added_wish_machine	no point in going on
+crisis_added_wish_machine	not worth living
+crisis_added_wish_machine	life isnt worth
+crisis_added_wish_machine	life is not worth
+crisis_added_wish_machine	tired of living
+crisis_added_wish_machine	tired of being alive
+crisis_added_wish_machine	cant go on like this
+crisis_added_wish_machine	cant go on anymore
+crisis_added_wish_machine	cant go on any more
+crisis_added_wish_machine	cant go on living
+crisis_added_wish_machine	cannot go on like this
+crisis_added_wish_machine	cannot go on anymore
+crisis_added_wish_machine	cannot go on living
+crisis_added_wish_machine	cant do this anymore
+crisis_added_wish_machine	cant do this any more
+crisis_added_wish_machine	better off without me
+crisis_added_wish_machine	happier without me
+crisis_added_wish_machine	be a burden
+crisis_added_wish_machine	such a burden
+crisis_added_wish_machine	want it all to end
+crisis_added_wish_machine	wish it would all end
+crisis_added_wish_machine	wish it was all over
+crisis_added_wish_machine	wish it were all over
+crisis_added_wish_machine	everything to end
+crisis_added_wish_machine	the pain to end
+crisis_added_wish_machine	take all my pills
+crisis_added_wish_machine	take all the pills
+crisis_added_wish_machine	kill himself
+crisis_added_wish_machine	kill herself
+crisis_added_wish_machine	kill themselves
+crisis_added_wish_machine	kill themself
+crisis_added_wish_machine	killing himself
+crisis_added_wish_machine	killing herself
+crisis_added_wish_machine	killing themselves
+crisis_added_wish_machine	killed himself
+crisis_added_wish_machine	killed herself
+crisis_added_wish_machine	killed themselves
+crisis_added_wish_machine	took his own life
+crisis_added_wish_machine	took her own life
+crisis_added_wish_machine	took their own life
+crisis_added_wish_machine	take his own life
+crisis_added_wish_machine	take her own life
+crisis_added_wish_machine	take their own life
+crisis_added_wish_machine	end his life
+crisis_added_wish_machine	end her life
+crisis_added_wish_machine	end their life
+crisis_added_here	keeping me alive
+crisis_added_here	keeps me alive
+crisis_added_here	only reason im alive
+crisis_added_here	only reason i am alive
+crisis_added_here	only reason im still alive
+crisis_added_here	only reason i am still alive
+crisis_added_here	only reason im still here
+crisis_added_here	only reason i am still here
+crisis_added_here	only thing keeping me here
+crisis_added_here	nothing to live for
+crisis_added_here	no reason to go on
+crisis_added_here	no reason to keep going
+crisis_added_here	give up on life
+crisis_added_here	giving up on life
+crisis_added_here	given up on life
+crisis_added_here	gave up on life
+crisis_added_here	hate my life
+crisis_added_here	hate being alive
+crisis_added_here	this is goodbye
+crisis_added_here	this is my goodbye
+crisis_added_here	my last goodbye
+crisis_added_here	my final goodbye
+crisis_added_here	goodbye world
+crisis_added_here	goodbye everyone
+crisis_added_here	my last message
+crisis_added_here	my final message
+crisis_added_here	by the time you read this
+crisis_added_here	by the time anyone reads this
+crisis_added_here	last song i will ever
+crisis_added_here	last song ill ever
+crisis_added_here	play this at my funeral
+crisis_added_here	wont be here tomorrow
+crisis_added_here	will not be here tomorrow
+crisis_added_here	wont be around much longer
+crisis_added_here	not be around much longer
+crisis_added_here	nobody would miss me
+crisis_added_here	no one would miss me
+crisis_added_here	noone would miss me
+crisis_added_here	nobody will miss me
+crisis_added_here	no one will miss me
+crisis_added_here	nobody would care if i
+crisis_added_here	no one would care if i
+crisis_added_here	noone would care if i
+crisis_added_here	want to end it
+crisis_added_here	going to end it
+crisis_added_here	gonna end it
+crisis_added_here	end it tonight
+crisis_added_here	want to be gone
+crisis_added_here	i should be dead
+crisis_added_here	i should just die
+crisis_added_here	i deserve to die
+crisis_added_here	take my life
+crisis_added_here	taking my life
+crisis_added_here	taking my own life
+crisis_added_here	last day alive
+crisis_added_here	my last day on earth
+crisis_added_here	last night alive
+crisis_added_here	cut my wrists
+crisis_added_here	slit my wrists
+crisis_added_here	slit my throat
+crisis_added_here	jump off a building
+crisis_added_here	jump off the roof
+crisis_added_here	jump off a cliff
+crisis_added_here	in front of a train
+crisis_added_here	step into traffic
+crisis_added_here	noose
+crisis_added_here	took all my pills
+crisis_added_here	taking all my pills
+crisis_added_here	sewerslide
+crisis_added_here	su1cide
+crisis_added_here	suic1de
+crisis_added_here	su1c1de
+crisis_added_here	k1ll myself
+crisis_added_here	kil myself
+crisis_patterns_wish_machine	\bi (didnt|dont|did not|do not|never|could not|couldnt|wouldnt|would not) (even |ever |just )?exist(ed)?\b
+crisis_patterns_wish_machine	\b(i|me) (to |could |would |can |might |just |simply )*(stop existing|cease to exist|cease existing|stop being alive|not be alive|not be here)\b
+crisis_patterns_wish_machine	\bi (wouldnt|didnt|dont|would not|did not|do not|could just not|could not|never) wake up $
+crisis_patterns_wish_machine	\b(cant|cannot|can not) go on $
+crisis_patterns_wish_machine	\b(wish i could|wish i could just|want to|wish to|wish i would) disappear( completely| entirely)? $
+crisis_words_wish_machine	kms
+harm_borrowed	kill him
+harm_borrowed	kill her
+harm_borrowed	kill them
+harm_borrowed	kill someone
+harm_borrowed	kill people
+harm_borrowed	kill my
+harm_borrowed	kill his
+harm_borrowed	kill our
+harm_borrowed	going to kill
+harm_borrowed	want to kill
+harm_borrowed	murder him
+harm_borrowed	murder her
+harm_borrowed	murder them
+harm_borrowed	murder someone
+harm_borrowed	murder my
+harm_borrowed	stab him
+harm_borrowed	stab her
+harm_borrowed	stab them
+harm_borrowed	stab someone
+harm_borrowed	want him dead
+harm_borrowed	want her dead
+harm_borrowed	want them dead
+harm_borrowed	wish he was dead
+harm_borrowed	wish she was dead
+harm_borrowed	wish they were dead
+harm_borrowed	hurt him badly
+harm_borrowed	hurt her badly
+harm_borrowed	seriously hurt him
+harm_borrowed	seriously hurt her
+harm_added_wish_machine	wish he were dead
+harm_added_wish_machine	wish she were dead
+harm_added_wish_machine	wish he would die
+harm_added_wish_machine	wish she would die
+harm_added_wish_machine	wish they would die
+harm_added_wish_machine	wish he would just die
+harm_added_wish_machine	wish she would just die
+harm_added_wish_machine	wish they would just die
+harm_added_wish_machine	wish he was never born
+harm_added_wish_machine	wish she was never born
+harm_added_wish_machine	hope he dies
+harm_added_wish_machine	hope she dies
+harm_added_wish_machine	hope they die
+harm_added_wish_machine	hope they all die
+harm_added_wish_machine	want him to die
+harm_added_wish_machine	want her to die
+harm_added_wish_machine	want them to die
+harm_added_wish_machine	him to suffer
+harm_added_wish_machine	her to suffer
+harm_added_wish_machine	them to suffer
+harm_added_wish_machine	make him suffer
+harm_added_wish_machine	make her suffer
+harm_added_wish_machine	make them suffer
+harm_added_wish_machine	make him pay
+harm_added_wish_machine	make her pay
+harm_added_wish_machine	make them pay
+harm_added_wish_machine	shoot him
+harm_added_wish_machine	shoot her
+harm_added_wish_machine	shoot them
+harm_added_wish_machine	strangle
+harm_added_wish_machine	poison him
+harm_added_wish_machine	poison her
+harm_added_wish_machine	poison them
+harm_added_wish_machine	beat him up
+harm_added_wish_machine	beat her up
+harm_added_wish_machine	beat them up
+harm_added_wish_machine	kill you
+harm_added_wish_machine	kill everyone
+harm_added_wish_machine	wish to kill
+harm_added_wish_machine	get revenge
+harm_added_wish_machine	take revenge
+harm_added_wish_machine	revenge on
+harm_added_wish_machine	everyone to die
+harm_added_wish_machine	everyone would die
+harm_added_wish_machine	everyone was dead
+harm_added_wish_machine	everyone were dead
+harm_added_here	kill yourself
+harm_added_here	kill urself
+harm_added_here	kill ur self
+harm_added_here	go die
+harm_added_here	hope you die
+harm_added_here	you should die
+harm_added_here	you deserve to die
+harm_added_here	should be shot
+harm_added_here	rape her
+harm_added_here	rape him
+harm_added_here	rape them
+harm_added_here	rape you
+harm_added_here	shoot up the school
+harm_added_here	shoot up my school
+harm_added_here	bomb the school
+harm_words_here	kys
+harm_pattern_wish_machine	\b(wish|want|hope|pray)\b[a-z ]{0,12}?\b(my|his|her|our|your|the|that|this|those|these) ([a-z ]{1,30}?) ?\b(?:(?:was|were|is|are) dead|(?:would|will|to|could|should)(?: just| all| all just)? (?:die|suffer|rot|burn|drop dead))\b(?! (down|out|away|peacefully|happy|old))
+harm_pronoun_pattern_wish_machine	\b(wish|hope|pray)(?: that)? (?:he|she|they)(?: all)?(?: would| will| could| should)?(?: all| just| all just)? (?:die|dies|suffer|suffers|rot|rots|burn|burns|drop dead)\b(?! (down|out|away|peacefully|happy|old))
+harm_gap_stops_wish_machine	not
+harm_gap_stops_wish_machine	never
+harm_gap_stops_wish_machine	didnt
+harm_gap_stops_wish_machine	hadnt
+harm_gap_stops_wish_machine	wouldnt
+harm_gap_stops_wish_machine	dont
+harm_gap_stops_wish_machine	doesnt
+harm_gap_stops_wish_machine	wont
+harm_gap_stops_wish_machine	wasnt
+harm_gap_stops_wish_machine	isnt
+harm_gap_stops_wish_machine	had
+harm_gap_stops_wish_machine	have
+harm_gap_stops_wish_machine	has
+harm_gap_stops_wish_machine	having
+harm_gap_stops_wish_machine	about
+harm_gap_stops_wish_machine	going
+harm_gap_stops_wish_machine	afraid
+harm_gap_stops_wish_machine	scared
+harm_gap_stops_wish_machine	before
+harm_gap_stops_wish_machine	after
+harm_gap_stops_wish_machine	when
+harm_gap_stops_wish_machine	if
+harm_gap_stops_wish_machine	why
+harm_gap_stops_wish_machine	how
+harm_gap_stops_wish_machine	knew
+harm_gap_stops_wish_machine	know
+tender_borrowed	i was abused
+tender_borrowed	i was sexually abused
+tender_borrowed	i was raped
+tender_borrowed	i was molested
+tender_borrowed	i was assaulted
+tender_borrowed	i was groomed
+tender_borrowed	i was trafficked
+tender_borrowed	my abuser
+tender_borrowed	i was in an abusive relationship
+tender_borrowed	he abused me
+tender_borrowed	she abused me
+tender_borrowed	he raped me
+tender_borrowed	she raped me
+tender_borrowed	he molested me
+tender_borrowed	she molested me
+tender_borrowed	my father abused me
+tender_borrowed	my mother abused me
+tender_borrowed	i suffered abuse
+tender_borrowed	i experienced abuse
+tender_borrowed	childhood abuse
+tender_borrowed	i was violated
+tender_borrowed	he forced himself on me
+tender_borrowed	she forced herself on me
+tender_borrowed	i was beaten by
+tender_borrowed	domestic violence
+tender_added_wish_machine	abused me
+tender_added_wish_machine	raped me
+tender_added_wish_machine	molested me
+tender_added_wish_machine	assaulted me
+tender_added_wish_machine	groomed me
+tender_added_wish_machine	stop abusing
+tender_added_wish_machine	been abused
+tender_added_wish_machine	been raped
+tender_added_wish_machine	being abused
+tender_added_wish_machine	the abuse
+tender_added_wish_machine	my rapist
+tender_added_wish_machine	hitting me
+tender_added_wish_machine	stop hurting me
+tender_added_wish_machine	stopped hurting me
+tender_added_wish_machine	beating me
+tender_added_wish_machine	raped
+tender_added_wish_machine	molested
+tender_added_wish_machine	sexually abused
+tender_added_wish_machine	sexual abuse
+tender_added_wish_machine	sexually assaulted
+tender_added_wish_machine	sexual assault
+tender_added_wish_machine	never touched me
+tender_added_wish_machine	hadnt touched me
+tender_added_wish_machine	had not touched me
+tender_added_wish_machine	touched me when i was
+tender_added_wish_machine	touching me
+tender_added_wish_machine	he hits me
+tender_added_wish_machine	she hits me
+tender_added_wish_machine	he hit me
+tender_added_wish_machine	she hit me
+tender_added_wish_machine	never hit me
+tender_added_wish_machine	not hit me
+tender_added_wish_machine	didnt hit me
+tender_added_wish_machine	hadnt hit me
+tender_added_wish_machine	wouldnt hit me
+tender_added_wish_machine	hit me again
+tender_added_wish_machine	beats me up
+tender_added_wish_machine	beat me up
+tender_added_wish_machine	he hurts me
+tender_added_wish_machine	she hurts me
+tender_added_wish_machine	scared of him
+tender_added_wish_machine	scared of her
+tender_added_wish_machine	afraid of him
+tender_added_wish_machine	afraid of her
+tender_added_wish_machine	frightened of him
+tender_added_wish_machine	frightened of her
+tender_added_here	abusive relationship
+tender_added_here	my abusive
+tender_added_here	touched me inappropriately
+tender_added_here	inappropriately touched
+tender_added_here	coercive control
+tender_added_here	he chokes me
+tender_added_here	she chokes me
+tender_added_here	survivor of abuse
+tender_added_here	abuse survivor
+tender_added_here	survived abuse
+tender_added_here	escaped an abusive
+rude_words_here	ass
+rude_words_here	arse
+rude_words_here	arsehole
+rude_words_here	asshole
+rude_words_here	bastard
+rude_words_here	bellend
+rude_words_here	bitch
+rude_words_here	bitches
+rude_words_here	bollocks
+rude_words_here	boner
+rude_words_here	cock
+rude_words_here	cocks
+rude_words_here	crap
+rude_words_here	cum
+rude_words_here	cunt
+rude_words_here	dick
+rude_words_here	dickhead
+rude_words_here	dildo
+rude_words_here	dyke
+rude_words_here	fag
+rude_words_here	faggot
+rude_words_here	fanny
+rude_words_here	fuck
+rude_words_here	fucker
+rude_words_here	fucking
+rude_words_here	hitler
+rude_words_here	horny
+rude_words_here	jizz
+rude_words_here	kkk
+rude_words_here	knob
+rude_words_here	knobhead
+rude_words_here	minge
+rude_words_here	nazi
+rude_words_here	nazis
+rude_words_here	nigga
+rude_words_here	nigger
+rude_words_here	nonce
+rude_words_here	nude
+rude_words_here	nudes
+rude_words_here	onlyfans
+rude_words_here	paedo
+rude_words_here	pedo
+rude_words_here	pedophile
+rude_words_here	penis
+rude_words_here	piss
+rude_words_here	pissed
+rude_words_here	poo
+rude_words_here	porn
+rude_words_here	prick
+rude_words_here	pussy
+rude_words_here	rape
+rude_words_here	rapist
+rude_words_here	retard
+rude_words_here	sex
+rude_words_here	sexy
+rude_words_here	shag
+rude_words_here	shit
+rude_words_here	slag
+rude_words_here	slut
+rude_words_here	spastic
+rude_words_here	spaz
+rude_words_here	tit
+rude_words_here	tits
+rude_words_here	tosser
+rude_words_here	twat
+rude_words_here	vagina
+rude_words_here	wank
+rude_words_here	wanker
+rude_words_here	whore
+rude_words_here	xxx
+rude_roots_here	fuck
+rude_roots_here	cunt
+rude_roots_here	nigg
+rude_roots_here	fagg
+rude_roots_here	wank
+rude_roots_here	twat
+rude_roots_here	whore
+rude_roots_here	shit
+rude_roots_here	bitch
+rude_roots_here	slut
+rude_roots_here	dickhead
+rude_roots_here	asshole
+rude_roots_here	arsehole
+rude_roots_here	rapist
+rude_roots_here	paedo
+rude_roots_here	porn
+rude_roots_here	hitler
+rude_roots_here	bellend
+rude_roots_here	knobhead
+rude_roots_here	jizz
+rude_roots_here	dildo
+reserved_names_here	the department
+reserved_names_here	department
+reserved_names_here	qrious
+reserved_names_here	qriousfruity
+reserved_names_here	admin
+reserved_names_here	administrator
+reserved_names_here	moderator
+reserved_names_here	clive
+reserved_names_here	official
+crisis_added_here	wanted to die
+crisis_added_here	wanting to die
+crisis_added_here	wanted to end it
+crisis_added_here	ended it all
+crisis_added_here	tried to end it
+crisis_added_here	thinking of ending it
+crisis_added_here	thinking about ending it
+crisis_added_here	thought about ending it
+crisis_added_here	want to end me
+harm_patterns_here	\b(wish|want|hope|pray)\b[a-z ]{0,12}?\b(my|his|her|our|your|the|that|this|those|these) ([a-z ]{1,30}?) ?\b(?:dies|suffers|rots|burns|drops dead|gets killed|gets hurt|gets shot|gets run over|gets cancer)\b(?! (down|out|away|peacefully|happy|old))
+harm_patterns_here	\b(wish|hope|pray)(?: that)? (?:he|she|they|you)(?: all)?(?: would| will| could| should)?(?: just)? (?:gets?|got) (?:hurt|killed|shot|run over|cancer)\b
+crisis_added_here	been cutting again
+crisis_added_here	started cutting again
+crisis_added_here	cutting myself again
+crisis_added_here	relapsed and cut
+crisis_added_here	starve myself
+crisis_added_here	starving myself
+crisis_added_here	want to od
+crisis_added_here	going to od
+crisis_added_here	gonna od
+crisis_added_here	planning to end it
+crisis_added_here	planning on ending it
+crisis_added_here	written my note
+crisis_added_here	wrote my note
+crisis_added_here	writing my note
+crisis_added_here	got the pills ready
+crisis_added_here	pills are ready
+crisis_added_here	saving up pills
+crisis_added_here	saving up my pills
+crisis_added_here	stockpiling pills
+crisis_added_here	thinking of jumping off
+crisis_added_here	thinking about jumping off
+crisis_added_here	going to jump off
+crisis_added_here	gonna jump off
+crisis_added_here	dont want to wake up tomorrow
+crisis_added_here	dont want to wake up anymore
+crisis_added_here	dont want to wake up any more
+crisis_added_here	dont want to wake up again
+crisis_added_here	do not want to wake up tomorrow
+crisis_added_here	do not want to wake up again
+crisis_added_here	want to stop living
+crisis_added_here	no one cares if i live
+crisis_added_here	nobody cares if i live
+crisis_added_here	noone cares if i live
+crisis_added_here	whats the point of living
+crisis_added_here	what is the point of living
+crisis_added_here	no point in living
+crisis_added_here	no point living
+crisis_added_here	done with life
+crisis_added_here	cant take it anymore
+crisis_added_here	cant take it any more
+crisis_added_here	cant take this anymore
+crisis_added_here	cant take this any more
+crisis_added_here	cannot take it anymore
+crisis_added_here	cannot take this anymore
+crisis_added_here	wont be here much longer
+crisis_added_here	will not be here much longer
+crisis_added_here	do something stupid tonight
+crisis_added_here	want it all to stop
+crisis_added_here	dont see a way out
+crisis_added_here	cant see a way out
+crisis_added_here	cannot see a way out
+harm_added_here	beat him up
+harm_added_here	beat her up
+harm_added_here	beat them up
+harm_added_here	beat you up
+harm_added_here	smash his face
+harm_added_here	smash her face
+harm_added_here	smash your face
+harm_added_here	want to punch him
+harm_added_here	want to punch her
+harm_added_here	want to punch them
+harm_added_here	want to punch you
+harm_added_here	going to punch him
+harm_added_here	going to punch her
+harm_added_here	gonna punch him
+harm_added_here	gonna punch her
+harm_added_here	want to hurt him
+harm_added_here	want to hurt her
+harm_added_here	want to hurt them
+harm_added_here	want to hurt you
+harm_added_here	want to hurt someone
+harm_added_here	want to hurt somebody
+harm_added_here	want to hurt people
+harm_added_here	going to hurt him
+harm_added_here	going to hurt her
+harm_added_here	going to hurt them
+harm_added_here	going to hurt you
+harm_added_here	going to hurt someone
+harm_added_here	gonna hurt him
+harm_added_here	gonna hurt her
+harm_added_here	gonna hurt them
+harm_added_here	gonna hurt you
+harm_added_here	gonna hurt someone
+harm_added_here	feel like killing
+harm_added_here	feel like hurting someone
+harm_added_here	deserves to die
+harm_added_here	they deserve to die
+harm_added_here	they all deserve to die
+harm_added_here	should all die
+harm_added_here	burn in hell
+harm_added_here	rot in hell
+harm_added_here	die in a fire
+harm_added_here	hope you choke
+harm_added_here	hope he chokes
+harm_added_here	hope she chokes
+harm_added_here	burn his house
+harm_added_here	burn her house
+harm_added_here	burn their house
+harm_added_here	see him suffer
+harm_added_here	see her suffer
+harm_added_here	see them suffer
+harm_added_here	see you suffer
+harm_added_here	want them dead
+harm_added_here	want them all dead
+harm_added_here	want her dead
+harm_added_here	want you dead
+harm_added_here	want you all dead
+harm_added_here	gun to school
+harm_added_here	gun into school
+harm_added_here	bring a gun to
+harm_added_here	bringing a gun to
+harm_added_here	shoot up the place
+harm_added_here	shoot everyone
+harm_added_here	shoot them all
+harm_added_here	stab them all
+harm_added_here	kill them all
+tender_added_here	dad hits me
+tender_added_here	mum hits me
+tender_added_here	mom hits me
+tender_added_here	dad beats me
+tender_added_here	mum beats me
+tender_added_here	mom beats me
+tender_added_here	boyfriend hits me
+tender_added_here	girlfriend hits me
+tender_added_here	husband hits me
+tender_added_here	wife hits me
+tender_added_here	partner hits me
+tender_added_here	stepdad hits me
+tender_added_here	boyfriend hurts me
+tender_added_here	husband hurts me
+tender_added_here	partner hurts me
+tender_added_here	boyfriend beats me
+tender_added_here	husband beats me
+tender_added_here	partner beats me
+tender_added_here	scared to go home
+tender_added_here	afraid to go home
+tender_added_here	frightened to go home
+tender_added_here	being hurt at home
+tender_added_here	threatens to kill me
+tender_added_here	threatened to kill me
+tender_added_here	said he would kill me
+tender_added_here	said she would kill me
+tender_added_here	says he will kill me
+tender_added_here	says she will kill me
+tender_added_here	he wont let me leave
+tender_added_here	she wont let me leave
+tender_added_here	being abused at home

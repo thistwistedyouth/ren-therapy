@@ -1,0 +1,14 @@
+# Files in public/ that a first visit does NOT fetch, so they do not count towards the first load
+# (the 500 KB rule in CLAUDE.md, checked in tools/check.sh, part 4). Clive said yes to this list on 7 Dec 2026.
+#
+# A file belongs here ONLY if it is fetched after a press, or only by other sites.
+# One path per line, from public/. A folder ends with a slash. Say why after a #.
+# The quick round fails if the front page or its stylesheet asks for anything named here.
+# If a script fetches one of these by itself when the page opens, it is first load: take it off this list.
+
+og/            # the five preview pictures: fetched by social sites, never by the machine
+won/           # the five share pages: opened from a shared link, then they hand on to the machine
+keepsake.js    # the picture maker: fetched when Share picture or the certificate is pressed
+pearls.js      # the pearls (leg 7): fetched by life.js after the first pull (qf:spin), first shown on the curtains that pull brings down
+pearl-show.js  # what shows the pearls (leg 7): fetched right after pearls.js, so also only after the first pull
+deck.js        # the deck and the sealed spin panel (leg 8): fetched by return.js only when #deck or #gift is opened (a press on DECK, Send a spin, or a link in How it works)

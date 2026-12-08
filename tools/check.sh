@@ -70,7 +70,8 @@ found="$(scan -il '(www\.|//)youtube\.com/embed' public 2>/dev/null | tr '\n' ' 
 # ---------------------------------------------------------------- 2b. this machine's own rules
 # REN'S NAME ONLY AS FACT: the unofficial line is always on the page, and nothing claims his backing.
 grep -q 'Not made with, or endorsed by, Ren or his team' public/index.html 2>/dev/null && ok "The unofficial line is on the front page." || say "public/index.html has lost the unofficial line (Not made with, or endorsed by, Ren or his team)."
-found="$(scan -il -e 'powered by ren' -e '(^|[^n])official' public 2>/dev/null | tr '\n' ' ')"
+# The gate's own lists hold "official" as a reserved nickname (nobody may sign a card with it), so those two files are left out.
+found="$(scan -il -e 'powered by ren' -e '(^|[^n])official' public 2>/dev/null | grep -v -e '^public/gate.js$' -e '^public/api/gate-phrases.php$' | tr '\n' ' ')"
 [ -z "$found" ] && ok "Nothing says 'official' or 'powered by'." || say "Words that read as Ren's backing are in: $found"
 grep -qi 'not therapy' public/index.html 2>/dev/null && ok "The front page says it is not therapy." || say "public/index.html must say it is not therapy."
 
@@ -116,10 +117,41 @@ if [ -d public/admin ]; then
   { [ -f public/admin/.htaccess ] && grep -qE '^(Require|AuthType)' public/admin/.htaccess; } && ok "The desk carries its lock file (public/admin/.htaccess)." || say "public/admin/ has no .htaccess that locks it."
 else hold "The desk (public/admin/) arrives in leg 4."; fi
 
+# THE REN CABINET: the server scripts are closed until its leg 4 has typed the safety tests live. While the page's
+# server switch is off, public/api/.htaccess must refuse every script but the server check.
+if grep -qE '^[[:space:]]*server:[[:space:]]*false' public/switches.js 2>/dev/null; then
+  if [ -f public/api/.htaccess ] && grep -q '^Require all denied' public/api/.htaccess; then ok "The server scripts are shut while the server switch is off."
+  else say "The server switch is off but public/api/.htaccess does not shut the server scripts."; fi
+else
+  [ -f public/api/.htaccess ] && say "The server switch is on but public/api/.htaccess still shuts the server scripts. Leg 4 takes that file away." || ok "The server switch is on and the server scripts are open."
+fi
+
 # ---------------------------------------------------------------- 4. the weight
-bytes="$(find public -type f ! -path 'public/art/*' ! -path 'public/api/*' ! -path 'public/admin/*' ! -path 'public/data/*' -exec cat {} + | wc -c | tr -d ' ')"
+# The first load is what a first visit fetches before anyone presses anything. Everything in public/
+# counts, except the painting (art/), what only the server reads (api/, admin/, data/), and what is
+# named in tools/late-load.txt: files fetched ONLY after a press, or ONLY by other sites (preview
+# pictures, share pages). A file named there must not be asked for by the front page or its stylesheet.
+# (Clive said yes to this on 7 Dec 2026, DECISIONS.md. Until then every file counted, fetched or not.)
+skip=( ! -path 'public/art/*' ! -path 'public/api/*' ! -path 'public/admin/*' ! -path 'public/data/*' )
+latebad=""
+if [ -f tools/late-load.txt ]; then
+  while IFS= read -r entry; do
+    entry="${entry%%#*}"; entry="$(printf '%s' "$entry" | tr -d '\r' | sed -E 's/^[[:space:]]+//; s/[[:space:]]+$//')"
+    [ -z "$entry" ] && continue
+    case "$entry" in *..*|/*|art/*|api/*|admin/*|data/*|index.html|style.css) latebad="$latebad $entry (not allowed in the list);"; continue ;; esac
+    [ -e "public/$entry" ] || { latebad="$latebad $entry (not in public/);"; continue; }
+    if grep -qE "(src|href)=\"/?${entry//./\\.}" public/index.html || grep -qE "url\([\"']?/?${entry//./\\.}" public/style.css; then
+      latebad="$latebad $entry (the front page asks for it, so it is first load);"; continue
+    fi
+    case "$entry" in */) skip+=( ! -path "public/${entry}*" ) ;; *) skip+=( ! -path "public/$entry" ) ;; esac
+  done < tools/late-load.txt
+fi
+[ -z "$latebad" ] || say "tools/late-load.txt names something it may not:$latebad"
+bytes="$(find public -type f "${skip[@]}" -exec cat {} + | wc -c | tr -d ' ')"
+allbytes="$(find public -type f ! -path 'public/art/*' ! -path 'public/api/*' ! -path 'public/admin/*' ! -path 'public/data/*' -exec cat {} + | wc -c | tr -d ' ')"
 kb=$(( (bytes + 1023) / 1024 ))
-[ "$bytes" -le 512000 ] && ok "The first load is ${kb} KB (the limit is 500, not counting public/art/)." || say "The first load is ${kb} KB. The limit is 500 KB, not counting public/art/."
+latekb=$(( (allbytes - bytes + 1023) / 1024 ))
+[ "$bytes" -le 512000 ] && ok "The first load is ${kb} KB (the limit is 500, not counting public/art/). Another ${latekb} KB loads only when asked for (tools/late-load.txt)." || say "The first load is ${kb} KB. The limit is 500 KB, not counting public/art/ or what tools/late-load.txt names."
 big="$(find public/art -type f -size +300k 2>/dev/null | tr '\n' ' ')"
 [ -z "$big" ] && ok "No picture in public/art/ is over 300 KB." || say "Over 300 KB in public/art/: $big"
 

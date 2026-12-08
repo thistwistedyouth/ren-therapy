@@ -1,0 +1,9 @@
+# THE REN CABINET, leg 2: the server scripts are here, whole, but closed to every visitor until this
+# project's leg 4 has typed the safety test messages into the live machine by hand. Only the server check answers.
+# Leg 4 takes this file away in the same save that turns the send, server and feed switches on.
+<FilesMatch "\.php$">
+Require all denied
+</FilesMatch>
+<Files "health.php">
+Require all granted
+</Files>
