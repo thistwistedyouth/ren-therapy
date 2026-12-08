@@ -75,6 +75,24 @@ found="$(scan -il -e 'powered by ren' -e '(^|[^n])official' public 2>/dev/null |
 [ -z "$found" ] && ok "Nothing says 'official' or 'powered by'." || say "Words that read as Ren's backing are in: $found"
 grep -qi 'not therapy' public/index.html 2>/dev/null && ok "The front page says it is not therapy." || say "public/index.html must say it is not therapy."
 
+# EVERY SONG IS OFF UNTIL CLIVE SAYS YES (brief 03). The builder decides what is on, and writes it in two places:
+# the machine's own list (public/library.js) and "Playing now" in the picks list Clive reads (tools/library/PICKS.md).
+# They must name the same songs, so nothing plays that the picks list does not show him as playing.
+if [ -f public/library.js ] && [ -f tools/library/PICKS.md ]; then
+  playing_lib="$(grep -o 'id: "[^"]*"' public/library.js | sed 's/id: "//; s/"//' | sort | tr '
+' ' ')"
+  playing_picks="$(awk '/^## Playing now/{f=1} /^## Waiting for your yes/{f=0} f' tools/library/PICKS.md | grep -o 'watch?v=[A-Za-z0-9_-]*' | sed 's/watch?v=//' | sort | tr '
+' ' ')"
+  waiting_in_lib=""
+  for id in $(awk '/^## Waiting for your yes/{f=1} /^## (Dropped|Looked at)/{f=0} f' tools/library/PICKS.md | grep -o 'watch?v=[A-Za-z0-9_-]*' | sed 's/watch?v=//'); do
+    grep -q -- "id: \"$id\"" public/library.js && waiting_in_lib="$waiting_in_lib $id"
+  done
+  if [ -z "$playing_lib" ]; then say "No songs were found in public/library.js."
+  elif [ "$playing_lib" != "$playing_picks" ]; then say "The machine's song list and 'Playing now' in tools/library/PICKS.md do not name the same songs. Run the builder (tools/library/build.py)."
+  elif [ -n "$waiting_in_lib" ]; then say "A song that waits for Clive's yes is in the machine:$waiting_in_lib"
+  else ok "The machine plays only what the picks list shows as playing; no song that waits for a yes is in it."; fi
+else say "public/library.js or tools/library/PICKS.md is missing."; fi
+
 # It is a copy, not a link: nothing here points a visitor at the first machine.
 found="$(scan -il 'qriousfruity\.com' public 2>/dev/null | tr '\n' ' ')"
 [ -z "$found" ] && ok "Nothing in public/ says qriousfruity.com." || say "qriousfruity.com is named in: $found"

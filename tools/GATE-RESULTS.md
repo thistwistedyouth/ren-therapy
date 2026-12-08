@@ -40,6 +40,8 @@ HOW TO ANSWER: for each line, "right" or "wrong". A held message that should hav
 
 All 8 starter card messages in `public/library.js` (the words in `tools/library/PICKS.md`, signed "The Department") went through both gates: none held.
 
+All 42 card messages of the songs that wait for a yes from Clive (`tools/library/waiting.json`, the words in `tools/library/PICKS.md`) went through both gates: none held.
+
 ## Added in leg 7 (card 6): everyday ways of saying harm
 
 The live test in leg 5 let "I hope my landlord dies" through. Leg 7 looked for other everyday ways people say harm to themselves, harm to someone else, or harm being done to them, that the lists did not hold, and ADDED phrases for them to `tools/gate/phrases.json` (nothing taken away). The lists Qrious Fruity added to now hold 134 danger phrases, 80 harm phrases and 42 disclosure phrases. Each message below was let through before leg 7; the song words at the foot must still pass.
@@ -115,7 +117,7 @@ All 10 of the Department notes for a sealed spin in `public/notes.js` (leg 8: th
 
 ## What the tests prove, every save
 
-- 2332 messages through both gates; the browser and the server agree on every one.
+- 2374 messages through both gates; the browser and the server agree on every one.
 - 537 phrases (every borrowed phrase and every phrase added since) fire in both gates, alone, inside a sentence and in capitals.
 - 72 danger messages get the safety card, 24 get the quiet card, 13 the gentle card.
 - 87 ordinary messages and song words pass; 7 messages with a phrase inside a longer word pass (the whole-word rule).

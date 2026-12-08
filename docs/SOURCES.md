@@ -48,3 +48,16 @@ Everything in `public/` and `tools/` was copied from qrious-fruity at save `be1c
 | `tools/GATE-RESULTS.md` | Rewritten by the tests: 2332 messages (it was 2363, because there are 31 fewer starter cards); the gate's answers are the same |
 | `public/gate.js`, `public/api/gate.php`, `public/api/gate-phrases.php`, `tools/gate/phrases.json`, `tools/gate/floor.txt`, `tools/gate/build.js`, `tools/gate-test.sh`, `public/api/lib.php`, `public/api/submit.php`, `public/admin/.htaccess` | NOTHING. Checked byte for byte against `be1ca5c` |
 | `retired/holding-page.html` | Leg 1's holding page, moved here when the machine replaced it |
+
+## Leg 3: the library (8 Dec 2026)
+
+Nothing new was copied. These copied files were changed again.
+
+| File | What was changed |
+|---|---|
+| `tools/library/spec.py` | Rewritten: this cabinet's own 50 songs, with the `on` and `yes` marks. The leg 2 file is `retired/spec-leg2-standin.py` |
+| `tools/library/build.py` | Only songs that are on reach `public/library.js`; a song that needs listening cannot be on without Clive's yes; a sensitive song must be Dark; the shape is 40 to 50; writes `tools/library/waiting.json`; the picks list has two parts and lasting numbers |
+| `tools/gate/test.js` | ADDED: the card messages of the songs that wait go through both gates. Nothing taken away |
+| `tools/check.sh` | ADDED: the machine's list and "Playing now" in the picks list must name the same songs |
+| `tools/GATE-RESULTS.md` | Rewritten by the tests: 2374 messages (it was 2332: the 42 waiting cards). The gate's answers are the same |
+| `public/library.js`, `public/index.html` | Rebuilt: the same eight songs; the plain list no longer shows empty cards; `library.js?v=4` |

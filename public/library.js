@@ -1,11 +1,12 @@
-/* Qrious Fruity: the starter library (leg 3, brief 03; docs/PLAN.md section 10).
-   MADE BY tools/library/build.py on 2026-12-08 from Clive's Qrious Therapy list. Do not edit by hand:
+/* The RenTherapy cabinet: the songs it plays (docs/PLAN.md sections 8 and 9; brief 03).
+   MADE BY tools/library/build.py from Clive's own list. Do not edit by hand:
    change tools/library/spec.py and run the builder, or the next build undoes it.
-   Every song answered 200 from YouTube's oEmbed check (it exists and may be embedded).
+   ONLY SONGS THAT ARE ON ARE HERE: ones that need no listening first, and ones Clive has said yes to.
+   The rest wait in tools/library/PICKS.md. Every song answered 200 from YouTube's oEmbed check.
    id: YouTube. genre: sun, star, moon, lovers, strength. bpm: estimated, rounded (Clive can correct it at the desk).
    start: seconds of dead air to skip. dark: a content note first, the Samaritans line after. jackpot: in the live session pool.
    card: the starter card message, signed by. The artist is a credit, which is fact, and nothing more.
-   THE CARD MESSAGES ARE STARTER WORDS WRITTEN BY THE RELAY. Leg 5 runs every one through the safety gate. */
+   The card messages are starter words written by the relay. Both safety gates read every one on every save. */
 window.QF_LIBRARY = [
 	{ id: "5vbA514eVDc", title: "Praise You (Fatboy Slim cover)", artist: "The Big Push", genre: "sun", bpm: 110, start: 0, dark: false, jackpot: true,
 	  card: "For the part of you that kept going when nobody clapped. The Department is clapping. Quietly, but it counts.", by: "The Department" },

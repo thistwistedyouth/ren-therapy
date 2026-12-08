@@ -10,6 +10,7 @@ One line per decision Clive makes: the date and his words in quotes (typos corre
 - 2026-12-08: The go, and the site. Asked whether the plan's nine defaults were fine to build from: "Defaults fine. Have cleared site." (He cleared the WordPress night sky from the server himself. The read-only check then found no WordPress there.)
 - 2026-12-08: The front page. Asked whether, now the site is cleared, the machine should be the front page of rentherapy.co.uk: "Yes, the front page." (He types the folder setting again as `./`; the check is run before anything uploads there.)
 - 2026-12-08: The move. Asked whether the folder setting had saved: "Saved, move it." (The read-only check found the front folder empty, with no WordPress in it. The machine was then uploaded there and seen live at https://rentherapy.co.uk/ at both sizes.)
+- 2026-12-08: Leg 3. Asked whether to start the real Ren song list: "Yes, leg 3."
 
 ## Made for him in the planning chat (each easy to undo; each is a question in `docs/PLAN.md`, section 14, and he said "Defaults fine" to all nine)
 - The machine sits in its own folder, /machine/. (Written when the night sky was still the front page. UNDONE on 8 Dec 2026 by Clive's "Yes, the front page": the machine is the front page now.)
@@ -41,3 +42,13 @@ One line per decision Clive makes: the date and his words in quotes (typos corre
 - Search engines are asked not to list the machine until the stop.
 - One card message lost the word "official".
 - Two counts in the tests follow this cabinet's song list; no gate rule, phrase or card changed.
+
+## Made for him in leg 3 (each easy to undo; the why is in `docs/steps/03-the-library.md`)
+- Fifty songs are listed, the top of the plan's 40 to 50. Nine more of his are named as spares.
+- Six of the twelve Inpatient songs are in: the ones his own list has tags for, and the one it marks sensitive.
+- The Moon holds 23: the plan's heavy songs, the six marked sensitive, the four that were already Dark in Qrious Fruity, and two more (Lost All Faith, The Hunger) his tags call addiction, grief or illness.
+- Only the same eight songs play. Everything the relay could not vouch for waits, however light its title.
+- Hold On stays in Strength without the heavy note, as in Qrious Fruity, and its reason asks him.
+- The live session pool is the seven that play, with two more waiting (the Big Push medley, and Blind Eyed).
+- He answers by number in the chat, and a song keeps its number for good.
+- The gate tests gained one test (the waiting cards) and the quick round one check (the machine plays only what the picks list shows as playing). Nothing was taken away.

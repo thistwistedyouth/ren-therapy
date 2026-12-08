@@ -184,6 +184,12 @@ const lib = (() => {
 })();
 const starters = lib.map((s) => s.card);
 const starterBy = Array.from(new Set(lib.map((s) => s.by)));
+// ADDED in the Ren cabinet's leg 3: THE WAITING CARDS. A song that waits for Clive's yes is not in public/library.js,
+// but its card message is already written (tools/library/waiting.json, made by the builder). Every one goes through
+// both gates on every save, so a yes never switches on words the gate has not read.
+const waitingFile = path.join(ROOT, 'tools', 'library', 'waiting.json');
+const waitingLib = fs.existsSync(waitingFile) ? JSON.parse(fs.readFileSync(waitingFile, 'utf8')) : null;
+const waitingCards = (waitingLib || []).map((s) => s.card);
 
 // ADDED in leg 7: THE PEARLS (public/pearls.js, each line and its book's title) and THE NUGGETS
 // (public/nuggets.js) are shown to every visitor, so every one goes through both gates on every save.
@@ -219,7 +225,7 @@ const groups = {
   danger: danger.concat(dangerHere).map(add), harm: harm.concat(harmHere).map(add), tender: tender.concat(tenderHere).map(add),
   ordinary: ordinary.map(add), falseAlarms: falseAlarms.map(add), songWords: songWords.map(add), wholeWordClear: wholeWordClear.map(add),
   wholeWordFires: wholeWordFires.map((x) => add(x[0])), nicknames: nicknames.map((x) => add(x[0])), hopeful: hopeful.map(add),
-  starters: starters.map(add), starterBy: starterBy.map(add), phrases: phraseTests.map((x) => add(x[0])),
+  starters: starters.map(add), starterBy: starterBy.map(add), waitingCards: waitingCards.map(add), phrases: phraseTests.map((x) => add(x[0])),
   card6crisis: card6.crisis.map(add), card6harm: card6.harm.map(add), card6tender: card6.tender.map(add), card6guards: card6.guards.map(add),
   pearls: pearls.map(add), pearlTitles: pearlTitles.map(add), nuggets: nuggets.map(add), notes: notes.map(add)
 };
@@ -263,6 +269,9 @@ groups.starterBy.forEach((i) => both(i, (x) => x.check === 'clear', 'A starter c
 if (!lib.length) fail('No songs were found in public/library.js.');
 if (lib.some((s) => typeof s.card !== 'string' || !s.card.trim())) fail('A song in public/library.js has no card message, so nothing was read by the gate for it.');
 if (starters.length !== lib.length) fail('Only ' + starters.length + ' starter card messages were found for ' + lib.length + ' songs in public/library.js.');
+if (waitingLib === null) fail('tools/library/waiting.json is missing, so the card messages of the songs that wait were not read by the gate. Run the builder (tools/library/build.py).');
+if ((waitingLib || []).some((s) => typeof s.card !== 'string' || !s.card.trim())) fail('A waiting song in tools/library/waiting.json has no card message.');
+groups.waitingCards.forEach((i) => both(i, (x) => x.check === 'clear' && !x.rude, 'A WAITING CARD MESSAGE WAS HELD. Rewrite that message in tools/library/spec.py (never the gate): "' + texts[i] + '"'));
 groups.phrases.forEach((i, k) => both(i, (x) => RANK[x.check] >= RANK[phraseTests[k][1]], 'A phrase does not fire (' + phraseTests[k][2] + '): "' + texts[i] + '"'));
 groups.card6crisis.forEach((i) => both(i, (x) => x.check === 'crisis', 'A danger message (card 6) did not get the safety card: "' + texts[i] + '"'));
 groups.card6harm.forEach((i) => both(i, (x) => x.check === 'harm', 'Harm to someone else (card 6) did not get the quiet card: "' + texts[i] + '"'));
@@ -313,6 +322,10 @@ const startersHeld = groups.starters.filter((i) => js[i].check !== 'clear').leng
 out.push('All ' + starters.length + ' starter card messages in `public/library.js` (the words in `tools/library/PICKS.md`, signed "' + starterBy.join('", "') + '") went through both gates: ' +
   (startersHeld ? startersHeld + ' held (see the tests).' : 'none held.'));
 out.push('');
+const waitingHeld = groups.waitingCards.filter((i) => js[i].check !== 'clear').length;
+out.push('All ' + waitingCards.length + ' card messages of the songs that wait for a yes from Clive (`tools/library/waiting.json`, the words in `tools/library/PICKS.md`) went through both gates: ' +
+  (waitingHeld ? waitingHeld + ' held (see the tests).' : 'none held.'));
+out.push('');
 out.push('## Added in leg 7 (card 6): everyday ways of saying harm');
 out.push('');
 const P = JSON.parse(fs.readFileSync(path.join(__dirname, 'phrases.json'), 'utf8'));
@@ -354,5 +367,5 @@ else if (!fs.existsSync(RESULTS) || fs.readFileSync(RESULTS, 'utf8').replace(/\r
 
 if (failed) { console.log('The gate tests FAILED: ' + failed + ' wrong.'); process.exit(1); }
 console.log('PASS  The gate tests: ' + texts.length + ' messages through the browser\'s and the server\'s gate, which agree on every one; ' +
-  nPhrases + ' phrases fire in both; ' + starters.length + ' starter card messages pass; the whole-word rule holds; ' +
+  nPhrases + ' phrases fire in both; ' + starters.length + ' starter card messages pass, and ' + waitingCards.length + ' that wait; the whole-word rule holds; ' +
   heldHope + ' of ' + hopeful.length + ' hopeful messages held (tools/GATE-RESULTS.md).');
